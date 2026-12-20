@@ -1,0 +1,17 @@
+tabla,paso,filas_afectadas
+users,duplicados eliminados,300
+users,edad fuera de 18-100 -> nulo,663
+users,gasto mensual > 100 marcado (no se borra),100
+movies,duplicados eliminados,40
+watch_history,duplicados eliminados,5000
+watch_history,duracion > 600 min marcada (no se borra),382
+recommendation_logs,duplicados eliminados,2000
+search_logs,duplicados eliminados,1500
+reviews,duplicados eliminados,450
+watch_history,user_id sin usuario,0
+watch_history,movie_id sin pelicula,0
+recommendation_logs,user_id sin usuario,0
+recommendation_logs,movie_id sin pelicula,0
+search_logs,user_id sin usuario,0
+reviews,user_id sin usuario,0
+reviews,movie_id sin pelicula,0

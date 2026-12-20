@@ -1,0 +1,16 @@
+tabla,variable,tipo,filas,distintos
+users,user_id,id,10000,10000
+movies,movie_id,id,1000,1000
+movies,title,texto,1000,673
+watch_history,session_id,id,100000,100000
+watch_history,user_id,id,100000,10000
+watch_history,movie_id,id,100000,1000
+recommendation_logs,recommendation_id,id,50000,50000
+recommendation_logs,user_id,id,50000,9921
+recommendation_logs,movie_id,id,50000,1000
+search_logs,search_id,id,25000,25000
+search_logs,user_id,id,25000,9186
+reviews,review_id,id,15000,15000
+reviews,user_id,id,15000,7761
+reviews,movie_id,id,15000,1000
+reviews,review_text,texto,15000,30

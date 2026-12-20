@@ -1,0 +1,38 @@
+tabla,variable,tipo,n,pct_nulos,categorias,moda,pct_moda
+users,gender,nominal,9200,8.0,4,Female,45.7
+users,country,nominal,10000,0.0,2,USA,69.9
+users,state_province,nominal,10000,0.0,30,North Carolina,4.0
+users,city,nominal,10000,0.0,7762,North Michael,0.1
+users,subscription_plan,ordinal,10000,0.0,4,Standard,35.2
+users,is_active,binaria,10000,0.0,2,True,85.2
+users,primary_device,nominal,10000,0.0,6,Desktop,17.5
+movies,title,texto,1000,0.0,673,A Quest,0.6
+movies,content_type,nominal,1000,0.0,5,Movie,44.4
+movies,genre_primary,nominal,1000,0.0,20,Adventure,6.8
+movies,genre_secondary,nominal,357,64.3,20,Drama,7.8
+movies,rating,nominal,1000,0.0,11,TV-Y,9.9
+movies,language,nominal,1000,0.0,8,English,58.5
+movies,country_of_origin,nominal,1000,0.0,8,USA,52.6
+movies,is_netflix_original,binaria,1000,0.0,2,False,69.4
+movies,content_warning,binaria,1000,0.0,2,False,80.8
+watch_history,device_type,nominal,100000,0.0,5,Tablet,20.1
+watch_history,action,nominal,100000,0.0,4,started,25.2
+watch_history,quality,ordinal,100000,0.0,4,HD,50.0
+watch_history,location_country,nominal,100000,0.0,2,USA,69.7
+watch_history,is_download,binaria,100000,0.0,2,False,79.9
+watch_history,user_rating,ordinal,20114,79.9,5,4.0,29.2
+recommendation_logs,recommendation_type,nominal,50000,0.0,5,personalized,20.3
+recommendation_logs,was_clicked,binaria,50000,0.0,2,False,84.9
+recommendation_logs,device_type,nominal,50000,0.0,4,Tablet,25.1
+recommendation_logs,time_of_day,nominal,50000,0.0,4,evening,25.2
+recommendation_logs,algorithm_version,nominal,47478,5.0,4,v1.4,39.8
+search_logs,search_query,nominal,25000,0.0,32,stand up comedy,3.8
+search_logs,device_type,nominal,25000,0.0,4,Tablet,25.5
+search_logs,had_typo,binaria,25000,0.0,2,False,84.9
+search_logs,used_filters,binaria,25000,0.0,2,False,74.6
+search_logs,location_country,nominal,25000,0.0,2,USA,70.0
+reviews,rating,ordinal,15000,0.0,5,4,34.9
+reviews,device_type,nominal,15000,0.0,4,Mobile,25.4
+reviews,is_verified_watch,binaria,15000,0.0,2,True,80.6
+reviews,review_text,texto,14233,5.1,30,This series is a masterpiece!,6.4
+reviews,sentiment,ordinal,15000,0.0,3,positive,60.4

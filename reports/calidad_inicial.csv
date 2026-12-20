@@ -1,0 +1,7 @@
+tabla,filas,columnas,filas_duplicadas,ids_duplicados,columnas_con_nulos,pct_nulos_total
+users,10300,16,300,300,4,2.8
+movies,1040,18,40,40,6,19.61
+watch_history,105000,12,5000,5000,3,8.31
+recommendation_logs,52000,11,2000,2000,2,1.37
+search_logs,26500,11,1500,1500,2,5.09
+reviews,15450,12,450,450,4,3.03

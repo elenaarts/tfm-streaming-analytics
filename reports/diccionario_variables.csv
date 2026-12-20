@@ -1,0 +1,81 @@
+tabla,variable,tipo,tratamiento
+users,user_id,id,Unicidad y claves foráneas
+users,email,pii,Excluida del análisis (dato personal)
+users,first_name,pii,Excluida del análisis (dato personal)
+users,last_name,pii,Excluida del análisis (dato personal)
+users,age,discreta,Estadísticos y diagrama de barras
+users,gender,nominal,Frecuencias y moda
+users,country,nominal,Frecuencias y moda
+users,state_province,nominal,Frecuencias y moda
+users,city,nominal,Frecuencias y moda
+users,subscription_plan,ordinal,Frecuencias ordenadas y mediana
+users,subscription_start_date,fecha,Rango y serie mensual
+users,is_active,binaria,Proporción de verdaderos
+users,monthly_spend,continua,"Estadísticos, histograma y valores atípicos"
+users,primary_device,nominal,Frecuencias y moda
+users,household_size,discreta,Estadísticos y diagrama de barras
+users,created_at,fecha,Rango y serie mensual
+movies,movie_id,id,Unicidad y claves foráneas
+movies,title,texto,Nº de valores distintos y más frecuentes
+movies,content_type,nominal,Frecuencias y moda
+movies,genre_primary,nominal,Frecuencias y moda
+movies,genre_secondary,nominal,Frecuencias y moda
+movies,release_year,discreta,Estadísticos y diagrama de barras
+movies,duration_minutes,continua,"Estadísticos, histograma y valores atípicos"
+movies,rating,nominal,Frecuencias y moda
+movies,language,nominal,Frecuencias y moda
+movies,country_of_origin,nominal,Frecuencias y moda
+movies,imdb_rating,continua,"Estadísticos, histograma y valores atípicos"
+movies,production_budget,continua,"Estadísticos, histograma y valores atípicos"
+movies,box_office_revenue,continua,"Estadísticos, histograma y valores atípicos"
+movies,number_of_seasons,discreta,Estadísticos y diagrama de barras
+movies,number_of_episodes,discreta,Estadísticos y diagrama de barras
+movies,is_netflix_original,binaria,Proporción de verdaderos
+movies,added_to_platform,fecha,Rango y serie mensual
+movies,content_warning,binaria,Proporción de verdaderos
+watch_history,session_id,id,Unicidad y claves foráneas
+watch_history,user_id,id,Unicidad y claves foráneas
+watch_history,movie_id,id,Unicidad y claves foráneas
+watch_history,watch_date,fecha,Rango y serie mensual
+watch_history,device_type,nominal,Frecuencias y moda
+watch_history,watch_duration_minutes,continua,"Estadísticos, histograma y valores atípicos"
+watch_history,progress_percentage,continua,"Estadísticos, histograma y valores atípicos"
+watch_history,action,nominal,Frecuencias y moda
+watch_history,quality,ordinal,Frecuencias ordenadas y mediana
+watch_history,location_country,nominal,Frecuencias y moda
+watch_history,is_download,binaria,Proporción de verdaderos
+watch_history,user_rating,ordinal,Frecuencias ordenadas y mediana
+recommendation_logs,recommendation_id,id,Unicidad y claves foráneas
+recommendation_logs,user_id,id,Unicidad y claves foráneas
+recommendation_logs,movie_id,id,Unicidad y claves foráneas
+recommendation_logs,recommendation_date,fecha,Rango y serie mensual
+recommendation_logs,recommendation_type,nominal,Frecuencias y moda
+recommendation_logs,recommendation_score,continua,"Estadísticos, histograma y valores atípicos"
+recommendation_logs,was_clicked,binaria,Proporción de verdaderos
+recommendation_logs,position_in_list,discreta,Estadísticos y diagrama de barras
+recommendation_logs,device_type,nominal,Frecuencias y moda
+recommendation_logs,time_of_day,nominal,Frecuencias y moda
+recommendation_logs,algorithm_version,nominal,Frecuencias y moda
+search_logs,search_id,id,Unicidad y claves foráneas
+search_logs,user_id,id,Unicidad y claves foráneas
+search_logs,search_query,nominal,Frecuencias y moda
+search_logs,search_date,fecha,Rango y serie mensual
+search_logs,results_returned,discreta,Estadísticos y diagrama de barras
+search_logs,clicked_result_position,discreta,Estadísticos y diagrama de barras
+search_logs,device_type,nominal,Frecuencias y moda
+search_logs,search_duration_seconds,continua,"Estadísticos, histograma y valores atípicos"
+search_logs,had_typo,binaria,Proporción de verdaderos
+search_logs,used_filters,binaria,Proporción de verdaderos
+search_logs,location_country,nominal,Frecuencias y moda
+reviews,review_id,id,Unicidad y claves foráneas
+reviews,user_id,id,Unicidad y claves foráneas
+reviews,movie_id,id,Unicidad y claves foráneas
+reviews,rating,ordinal,Frecuencias ordenadas y mediana
+reviews,review_date,fecha,Rango y serie mensual
+reviews,device_type,nominal,Frecuencias y moda
+reviews,is_verified_watch,binaria,Proporción de verdaderos
+reviews,helpful_votes,discreta,Estadísticos y diagrama de barras
+reviews,total_votes,discreta,Estadísticos y diagrama de barras
+reviews,review_text,texto,Nº de valores distintos y más frecuentes
+reviews,sentiment,ordinal,Frecuencias ordenadas y mediana
+reviews,sentiment_score,continua,"Estadísticos, histograma y valores atípicos"

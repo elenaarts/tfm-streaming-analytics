@@ -1,0 +1,15 @@
+codigo,kpi,valor,unidad
+K01,Tasa de suscripciones activas,85.19,%
+K02,Tasa de abandono,14.81,%
+K03,Gasto mensual medio por usuario,22.271,USD
+K04,Duración media de sesión,65.701,min
+K05,Tiempo total de visionado por usuario,579.674,min
+K06,Tasa de finalización,24.833,%
+K07,Progreso medio de visionado,49.968,%
+K08,Cuota de visionado de contenido original,30.328,%
+K09,Cuota del género más visto,6.84,%
+K10,CTR global de recomendaciones,15.1,%
+K11,Tasa de búsquedas sin clic,51.084,%
+K12,Tasa de búsquedas con errores tipográficos,15.092,%
+K13,Valoración media de reseñas,3.659,1-5
+K14,Reseñas positivas,60.38,%

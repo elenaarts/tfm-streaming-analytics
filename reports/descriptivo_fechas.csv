@@ -1,0 +1,8 @@
+tabla,variable,n,pct_nulos,minimo,maximo
+users,subscription_start_date,10000,0.0,2022-08-02,2025-08-01
+users,created_at,10000,0.0,2022-08-03,2025-08-02
+movies,added_to_platform,1000,0.0,2020-08-02,2025-08-01
+watch_history,watch_date,100000,0.0,2024-01-01,2025-12-31
+recommendation_logs,recommendation_date,50000,0.0,2024-01-01,2025-12-31
+search_logs,search_date,25000,0.0,2024-01-01,2025-12-31
+reviews,review_date,15000,0.0,2024-01-01,2025-12-31

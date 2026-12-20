@@ -1,0 +1,39 @@
+variable,origen,tipo_pandas,pct_nulos,distintos
+user_id,users,object,0.0,10000
+age,users,float64,18.6,66
+gender,users,object,8.0,4
+country,users,object,0.0,2
+state_province,users,object,0.0,30
+city,users,object,0.0,7762
+subscription_plan,users,object,0.0,4
+subscription_start_date,users,datetime64[ns],0.0,1096
+is_active,users,bool,0.0,2
+monthly_spend,users,float64,9.9,3488
+primary_device,users,object,0.0,6
+household_size,users,float64,15.0,8
+created_at,users,datetime64[ns],0.0,10000
+n_sesiones,watch_history + movies,int64,0.0,22
+n_peliculas_distintas,watch_history + movies,int64,0.0,21
+minutos_totales,watch_history + movies,float64,0.0,6625
+duracion_media_sesion,watch_history + movies,float64,0.0,8414
+progreso_medio,watch_history + movies,float64,0.0,7675
+pct_descargas,watch_history + movies,float64,0.0,83
+valoracion_propia_media,watch_history + movies,float64,13.2,52
+pct_contenido_original,watch_history + movies,float64,0.0,95
+duracion_contenido_media,watch_history + movies,float64,0.0,4163
+imdb_medio_visto,watch_history + movies,float64,0.0,2129
+tasa_finalizacion,watch_history + movies,float64,0.0,88
+genero_mas_visto,watch_history + movies,object,0.0,20
+dispositivo_mas_usado,watch_history + movies,object,0.0,5
+n_recomendaciones,recommendation_logs,int64,0.0,17
+ctr,recommendation_logs,float64,0.8,40
+score_recomendacion_medio,recommendation_logs,float64,1.2,5786
+n_busquedas,search_logs,int64,0.0,10
+pct_busquedas_con_typo,search_logs,float64,8.1,20
+pct_busquedas_con_filtros,search_logs,float64,8.1,23
+pct_busquedas_sin_clic,search_logs,float64,8.1,24
+duracion_busqueda_media,search_logs,float64,9.1,2922
+n_resenas,reviews,int64,0.0,9
+valoracion_resena_media,reviews,float64,22.4,42
+sentimiento_medio,reviews,float64,25.0,2659
+pct_resenas_verificadas,reviews,float64,22.4,14
